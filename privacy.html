@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="index,follow" />
+  <title>Privacy Policy — Yours.</title>
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#0f1a2e;
+      --text:#e7eefc;
+      --muted:rgba(231,238,252,.72);
+      --line:rgba(231,238,252,.12);
+      --accent:#2dd4bf; /* teal */
+      --link:#7dd3fc;   /* sky */
+      --shadow: 0 20px 60px rgba(0,0,0,.35);
+      --radius: 16px;
+      --max: 980px;
+    }
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg:#f6f8fc;
+        --card:#ffffff;
+        --text:#0f172a;
+        --muted:rgba(15,23,42,.72);
+        --line:rgba(15,23,42,.12);
+        --accent:#0ea5a4;
+        --link:#0369a1;
+        --shadow: 0 14px 45px rgba(2,6,23,.10);
+      }
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 30% 0%, rgba(45,212,191,.18), transparent 60%),
+                  radial-gradient(1200px 800px at 80% 30%, rgba(125,211,252,.12), transparent 60%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.65;
+    }
+    header{
+      padding:48px 18px 18px;
+    }
+    .wrap{max-width:var(--max); margin:0 auto;}
+    .brand{
+      display:flex; align-items:center; gap:12px; margin-bottom:14px;
+      color:var(--muted); font-size:14px;
+    }
+    .dot{width:10px;height:10px;border-radius:999px;background:var(--accent); box-shadow:0 0 0 6px rgba(45,212,191,.15);}
+    h1{margin:0 0 6px; font-size:34px; letter-spacing:-.02em;}
+    .sub{color:var(--muted); margin:0;}
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,0)) , var(--card);
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 26px 22px;
+      margin: 16px 18px 42px;
+    }
+    h2{margin:22px 0 10px; font-size:18px;}
+    h2:first-child{margin-top:0;}
+    p{margin:10px 0;}
+    ul{margin:10px 0 10px 18px; padding:0;}
+    li{margin:6px 0; color:var(--text);}
+    .muted{color:var(--muted);}
+    a{color:var(--link); text-decoration:none;}
+    a:hover{text-decoration:underline;}
+    .pill{
+      display:inline-block; padding:6px 10px; border:1px solid var(--line);
+      border-radius:999px; color:var(--muted); font-size:12px; margin-top:10px;
+    }
+    .footer{
+      margin-top:22px; padding-top:14px; border-top:1px solid var(--line);
+      display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between;
+    }
+    .small{font-size:13px; color:var(--muted);}
+    code{background:rgba(125,211,252,.12); padding:2px 6px; border-radius:8px; border:1px solid var(--line);}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand"><span class="dot"></span><span>{{APP_NAME}}</span></div>
+      <h1>Privacy Policy</h1>
+      <p class="sub">Last updated: <strong>27/02/2026</strong></p>
+      <span class="pill">Privacy-first • No ads • No tracking</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <p>
+        This Privacy Policy explains how <strong>Yours.</strong> (the “App”) operated by
+        <strong>FOP Ievhen Korniiuk</strong>, registered in <strong>Ukraine</strong> (“we”, “us”, “our”),
+        handles information when you use the App.
+      </p>
+
+      <h2>1. Data storage (on-device)</h2>
+      <p>
+        Financial data you enter in the App (such as transactions, budgets, accounts, categories, goals)
+        is stored locally on your device. We do not operate our own backend servers for storing your financial data.
+      </p>
+      <ul>
+        <li>We do <strong>not</strong> collect or store your personal financial data on our servers.</li>
+        <li>We do <strong>not</strong> sell your data.</li>
+        <li>We do <strong>not</strong> use analytics or advertising trackers in the App.</li>
+      </ul>
+
+      <h2>2. Optional Google Drive backup (user-controlled)</h2>
+      <p>
+        The App may offer an optional feature to export and/or back up your data to your personal Google Drive
+        account. This feature is <strong>disabled by default</strong> and only works if you explicitly enable it.
+      </p>
+      <ul>
+        <li>Backup files are stored in <strong>your</strong> Google Drive account.</li>
+        <li>We do not receive or store your backup files.</li>
+        <li>Access is limited to the permissions you grant.</li>
+      </ul>
+      <p class="muted">
+        Google Drive is a third-party service governed by Google’s privacy policy and terms.
+      </p>
+
+      <h2>3. File export to device storage</h2>
+      <p>
+        The App can export files (for example, reports or backups) to your device’s internal storage, only upon your request.
+        Exported files are saved locally on your device.
+      </p>
+
+      <h2>4. Payments and subscriptions</h2>
+      <p>
+        The App may offer premium features via in-app purchases or subscriptions processed by Google Play.
+        We do not collect or store payment card details.
+      </p>
+      <ul>
+        <li>Payments are handled by Google Play.</li>
+        <li>Subscription management (renewal/cancellation) is done via your Google Play account settings.</li>
+      </ul>
+
+      <h2>5. Data sharing</h2>
+      <p>
+        We do not share your personal financial data with third parties. The App does not include third-party advertising,
+        tracking, or analytics SDKs.
+      </p>
+
+      <h2>6. Security</h2>
+      <p>
+        Because your financial data is stored locally, the security of your data depends on the security of your device.
+        We recommend enabling a device passcode/biometrics and keeping your OS updated.
+      </p>
+
+      <h2>7. Children’s privacy</h2>
+      <p>
+        The App is not intended for children under 13. We do not knowingly collect personal information from children.
+      </p>
+
+      <h2>8. Changes to this policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. The “Last updated” date will reflect the latest version.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        If you have any questions, contact us:
+        <br />
+        <strong>Email:</strong> <a href="mailto:{{SUPPORT_EMAIL}}">korniuk@ukr.net</a>
+        <br />
+        <strong>Operator:</strong> FOP Ievhen Korniiuk (Ukraine)
+      </p>
+
+      <div class="footer">
+        <div class="small">Document: <code>privacy.html</code></div>
+        <div class="small"><a href="./terms.html">Terms of Use</a></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
